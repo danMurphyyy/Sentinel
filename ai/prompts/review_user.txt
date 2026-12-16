@@ -1,0 +1,5 @@
+{pkg} {old}->{new}
+caps:{caps}
+<<<DIFF
+{hunks}
+DIFF>>>

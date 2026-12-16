@@ -1,0 +1,53 @@
+# Every source the collectors may contact. `collector` names the module in kb/collectors.
+# Order matters for --all: cisa_kev runs before osv_mal so OSV can keep the records
+# that link a KEV CVE to an npm/PyPI package.
+#
+# To swap NCSC for CISA's advisory feed, change only the rss entry's url (and name if
+# you like): url: https://www.cisa.gov/cybersecurity-advisories/all.xml
+
+cisa_kev:
+  collector: cisa_kev
+  tier: A
+  refresh_hours: 12
+  url: https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json
+
+osv_mal:
+  collector: osv_mal
+  tier: A
+  refresh_hours: 6
+  urls:
+    npm: https://osv-vulnerabilities.storage.googleapis.com/npm/all.zip
+    PyPI: https://osv-vulnerabilities.storage.googleapis.com/PyPI/all.zip
+  # "## Source: <name>" blocks inside OSV MAL details, mapped to our source keys.
+  # Names not listed here become their own source at tier "new".
+  cited_sources:
+    ghsa-malware: ghsa_malware
+    ossf-package-analysis: osv_mal
+
+ghsa_malware:
+  collector: ghsa_malware
+  tier: A
+  refresh_hours: 6
+  url: https://api.github.com/advisories
+  ecosystems: [npm, pip]
+
+datadog:
+  collector: datadog
+  tier: A
+  refresh_hours: 24
+  contents_url: https://api.github.com/repos/DataDog/malicious-software-packages-dataset/contents/samples/{eco}/manifest.json
+  raw_url: https://raw.githubusercontent.com/DataDog/malicious-software-packages-dataset/main/samples/{eco}/manifest.json
+  ecosystems: [npm, pypi]
+
+threatfox:
+  collector: threatfox
+  tier: B
+  refresh_hours: 1
+  url: https://threatfox-api.abuse.ch/api/v1/
+  days: 7
+
+ncsc_rss:
+  collector: ncsc_rss
+  tier: C
+  refresh_hours: 12
+  url: https://www.ncsc.gov.uk/api/1/services/v1/all-rss-feed.xml

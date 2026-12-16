@@ -1,0 +1,1 @@
+Summarise for a security analyst using only the evidence JSON. Copy risk level exactly. ≤100 words. Headings: What, Systems, Cause, Risk, Uncertainty, Action. Action is one of: pin known-good, override transitive, replace, remove, investigate.

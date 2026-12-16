@@ -1,0 +1,21 @@
+# Stage 5. Only these exact package versions may run under the monitor. The monitor does
+# NOT isolate anything (see docs/stage5-decisions.md): never add a real suspicious package.
+allowlist:
+  colour-utils:
+    ecosystem: PyPI
+    module: colour_utils
+    # The same files Stage 4 analyses (its local test index), so both stages judge one package.
+    versions:
+      "1.0.0": testpkgs/pypi/colour-utils/1.0.0
+      "1.1.0": testpkgs/pypi/colour-utils/1.1.0
+      "1.2.0": testpkgs/pypi/colour-utils/1.2.0
+      "1.2.1": testpkgs/pypi/colour-utils/1.2.1
+      # AI-layer variants: folders only, not in index.json, so Stage 4 never sees them as releases.
+      "1.2.1-rewritten": testpkgs/pypi/colour-utils/1.2.1-rewritten
+      "1.2.1-injection": testpkgs/pypi/colour-utils/1.2.1-injection
+      "1.3.0": testpkgs/pypi/colour-utils/1.3.0
+
+# Environment variation: extra variables per run. Some malware only acts in CI.
+profiles:
+  laptop: {}
+  ci: {CI: "true", GITHUB_ACTIONS: "true"}

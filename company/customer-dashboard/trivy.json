@@ -1,0 +1,1352 @@
+{
+  "SchemaVersion": 2,
+  "Trivy": {
+    "Version": "0.77.0"
+  },
+  "ReportID": "01a26aac-0ec8-7b7e-b2df-c9db5e3cd2e8",
+  "CreatedAt": "2026-12-12T14:33:10.6007534Z",
+  "ArtifactName": "customer-dashboard\\sbom.cdx.json",
+  "ArtifactType": "cyclonedx",
+  "Results": [
+    {
+      "Target": "Node.js",
+      "Class": "lang-pkgs",
+      "Type": "node-pkg",
+      "Packages": [
+        {
+          "ID": "@esbuild/linux-x64@0.21.5",
+          "Name": "@esbuild/linux-x64",
+          "Identifier": {
+            "PURL": "pkg:npm/%40esbuild/linux-x64@0.21.5",
+            "UID": "1c82a5c9d2a2d907",
+            "BOMRef": "pkg:npm/%40esbuild/linux-x64@0.21.5?package-id=fb327b298fd58ded"
+          },
+          "Version": "0.21.5",
+          "Licenses": [
+            "MIT"
+          ]
+        },
+        {
+          "ID": "@rollup/rollup-linux-x64-gnu@4.28.1",
+          "Name": "@rollup/rollup-linux-x64-gnu",
+          "Identifier": {
+            "PURL": "pkg:npm/%40rollup/rollup-linux-x64-gnu@4.28.1",
+            "UID": "fd3e175388aa69cb",
+            "BOMRef": "pkg:npm/%40rollup/rollup-linux-x64-gnu@4.28.1?package-id=e9a14a7c1d2fc90f"
+          },
+          "Version": "4.28.1",
+          "Licenses": [
+            "MIT"
+          ]
+        },
+        {
+          "ID": "@types/estree@1.0.6",
+          "Name": "@types/estree",
+          "Identifier": {
+            "PURL": "pkg:npm/%40types/estree@1.0.6",
+            "UID": "a5ce08c72fdf18ec",
+            "BOMRef": "pkg:npm/%40types/estree@1.0.6?package-id=af3bd131d8f5b420"
+          },
+          "Version": "1.0.6",
+          "Licenses": [
+            "MIT"
+          ]
+        },
+        {
+          "ID": "customer-dashboard@1.4.0",
+          "Name": "customer-dashboard",
+          "Identifier": {
+            "PURL": "pkg:npm/customer-dashboard@1.4.0",
+            "UID": "a6621befb3ee4596",
+            "BOMRef": "pkg:npm/customer-dashboard@1.4.0?package-id=7011f2250b3be302"
+          },
+          "Version": "1.4.0",
+          "DependsOn": [
+            "dayjs@1.11.13",
+            "react-dom@18.3.1",
+            "react@18.3.1"
+          ]
+        },
+        {
+          "ID": "dayjs@1.11.13",
+          "Name": "dayjs",
+          "Identifier": {
+            "PURL": "pkg:npm/dayjs@1.11.13",
+            "UID": "63e7657979fa5f1b",
+            "BOMRef": "pkg:npm/dayjs@1.11.13?package-id=51d0eb9363bbd6a3"
+          },
+          "Version": "1.11.13",
+          "Licenses": [
+            "MIT"
+          ]
+        },
+        {
+          "ID": "esbuild@0.21.5",
+          "Name": "esbuild",
+          "Identifier": {
+            "PURL": "pkg:npm/esbuild@0.21.5",
+            "UID": "625faeca3175ee3c",
+            "BOMRef": "pkg:npm/esbuild@0.21.5?package-id=54d55f435d8160ad"
+          },
+          "Version": "0.21.5",
+          "Licenses": [
+            "MIT"
+          ]
+        },
+        {
+          "ID": "js-tokens@4.0.0",
+          "Name": "js-tokens",
+          "Identifier": {
+            "PURL": "pkg:npm/js-tokens@4.0.0",
+            "UID": "609aae1fa4958086",
+            "BOMRef": "pkg:npm/js-tokens@4.0.0?package-id=5c15c49540ac8be7"
+          },
+          "Version": "4.0.0",
+          "Licenses": [
+            "MIT"
+          ]
+        },
+        {
+          "ID": "loose-envify@1.4.0",
+          "Name": "loose-envify",
+          "Identifier": {
+            "PURL": "pkg:npm/loose-envify@1.4.0",
+            "UID": "1e6fdb57f5d03259",
+            "BOMRef": "pkg:npm/loose-envify@1.4.0?package-id=16f61a99b1506f95"
+          },
+          "Version": "1.4.0",
+          "Licenses": [
+            "MIT"
+          ],
+          "DependsOn": [
+            "js-tokens@4.0.0"
+          ]
+        },
+        {
+          "ID": "nanoid@3.3.8",
+          "Name": "nanoid",
+          "Identifier": {
+            "PURL": "pkg:npm/nanoid@3.3.8",
+            "UID": "6b1fc5559f3671d9",
+            "BOMRef": "pkg:npm/nanoid@3.3.8?package-id=097918cb23d496df"
+          },
+          "Version": "3.3.8",
+          "Licenses": [
+            "MIT"
+          ]
+        },
+        {
+          "ID": "picocolors@1.1.1",
+          "Name": "picocolors",
+          "Identifier": {
+            "PURL": "pkg:npm/picocolors@1.1.1",
+            "UID": "ce2070e9ebf49210",
+            "BOMRef": "pkg:npm/picocolors@1.1.1?package-id=f1f0a294eb59303a"
+          },
+          "Version": "1.1.1",
+          "Licenses": [
+            "ISC"
+          ]
+        },
+        {
+          "ID": "postcss@8.4.49",
+          "Name": "postcss",
+          "Identifier": {
+            "PURL": "pkg:npm/postcss@8.4.49",
+            "UID": "e20c0bd5be4c3c72",
+            "BOMRef": "pkg:npm/postcss@8.4.49?package-id=95ef6a2e390a9b4c"
+          },
+          "Version": "8.4.49",
+          "Licenses": [
+            "MIT"
+          ],
+          "DependsOn": [
+            "nanoid@3.3.8",
+            "picocolors@1.1.1",
+            "source-map-js@1.2.1"
+          ]
+        },
+        {
+          "ID": "react@18.3.1",
+          "Name": "react",
+          "Identifier": {
+            "PURL": "pkg:npm/react@18.3.1",
+            "UID": "357db8a319a472f5",
+            "BOMRef": "pkg:npm/react@18.3.1?package-id=af8c5c8af1ee90d1"
+          },
+          "Version": "18.3.1",
+          "Licenses": [
+            "MIT"
+          ],
+          "DependsOn": [
+            "loose-envify@1.4.0"
+          ]
+        },
+        {
+          "ID": "react-dom@18.3.1",
+          "Name": "react-dom",
+          "Identifier": {
+            "PURL": "pkg:npm/react-dom@18.3.1",
+            "UID": "fe7c80c27f5cd410",
+            "BOMRef": "pkg:npm/react-dom@18.3.1?package-id=c01fa94a4ad433c1"
+          },
+          "Version": "18.3.1",
+          "Licenses": [
+            "MIT"
+          ],
+          "DependsOn": [
+            "loose-envify@1.4.0",
+            "scheduler@0.23.2"
+          ]
+        },
+        {
+          "ID": "rollup@4.28.1",
+          "Name": "rollup",
+          "Identifier": {
+            "PURL": "pkg:npm/rollup@4.28.1",
+            "UID": "ad65f22905ac1a8",
+            "BOMRef": "pkg:npm/rollup@4.28.1?package-id=02ccc3f8500ba113"
+          },
+          "Version": "4.28.1",
+          "Licenses": [
+            "MIT"
+          ],
+          "DependsOn": [
+            "@types/estree@1.0.6"
+          ]
+        },
+        {
+          "ID": "scheduler@0.23.2",
+          "Name": "scheduler",
+          "Identifier": {
+            "PURL": "pkg:npm/scheduler@0.23.2",
+            "UID": "959dbc31b83bae5d",
+            "BOMRef": "pkg:npm/scheduler@0.23.2?package-id=959a761f6ce6873e"
+          },
+          "Version": "0.23.2",
+          "Licenses": [
+            "MIT"
+          ],
+          "DependsOn": [
+            "loose-envify@1.4.0"
+          ]
+        },
+        {
+          "ID": "source-map-js@1.2.1",
+          "Name": "source-map-js",
+          "Identifier": {
+            "PURL": "pkg:npm/source-map-js@1.2.1",
+            "UID": "45c5dc3204bf1f92",
+            "BOMRef": "pkg:npm/source-map-js@1.2.1?package-id=ed8f94dc5ea4d45a"
+          },
+          "Version": "1.2.1",
+          "Licenses": [
+            "BSD-3-Clause"
+          ]
+        },
+        {
+          "ID": "vite@5.4.21",
+          "Name": "vite",
+          "Identifier": {
+            "PURL": "pkg:npm/vite@5.4.21",
+            "UID": "c33224fbbbcbb56a",
+            "BOMRef": "pkg:npm/vite@5.4.21?package-id=4010d014d34adb89"
+          },
+          "Version": "5.4.21",
+          "Licenses": [
+            "MIT"
+          ],
+          "DependsOn": [
+            "esbuild@0.21.5",
+            "postcss@8.4.49",
+            "rollup@4.28.1"
+          ]
+        }
+      ],
+      "Vulnerabilities": [
+        {
+          "VulnerabilityID": "GHSA-67mh-4wv8-2f99",
+          "PkgID": "esbuild@0.21.5",
+          "PkgName": "esbuild",
+          "PkgIdentifier": {
+            "PURL": "pkg:npm/esbuild@0.21.5",
+            "UID": "625faeca3175ee3c",
+            "BOMRef": "pkg:npm/esbuild@0.21.5?package-id=54d55f435d8160ad"
+          },
+          "InstalledVersion": "0.21.5",
+          "FixedVersion": "0.25.0",
+          "Status": "fixed",
+          "SeveritySource": "ghsa",
+          "PrimaryURL": "https://github.com/advisories/GHSA-67mh-4wv8-2f99",
+          "DataSource": {
+            "ID": "ghsa",
+            "Name": "GitHub Security Advisory npm",
+            "URL": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Anpm"
+          },
+          "Fingerprint": "sha256:652a5db92c6d982fc15aa026d7621d5d7bf63a7d0d3e1eb554ff4441b1a3fc26",
+          "Title": "esbuild enables any website to send any requests to the development server and read the response",
+          "Description": "### Summary\n\nesbuild allows any websites to send any request to the development server and read the response due to default CORS settings.\n\n### Details\n\nesbuild sets `Access-Control-Allow-Origin: *` header to all requests, including the SSE connection, which allows any websites to send any request to the development server and read the response.\n\nhttps://github.com/evanw/esbuild/blob/df815ac27b84f8b34374c9182a93c94718f8a630/pkg/api/serve_other.go#L121\nhttps://github.com/evanw/esbuild/blob/df815ac27b84f8b34374c9182a93c94718f8a630/pkg/api/serve_other.go#L363\n\n**Attack scenario**:\n\n1. The attacker serves a malicious web page (`http://malicious.example.com`).\n1. The user accesses the malicious web page.\n1. The attacker sends a `fetch('http://127.0.0.1:8000/main.js')` request by JS in that malicious web page. This request is normally blocked by same-origin policy, but that's not the case for the reasons above.\n1. The attacker gets the content of `http://127.0.0.1:8000/main.js`.\n\nIn this scenario, I assumed that the attacker knows the URL of the bundle output file name. But the attacker can also get that information by\n\n- Fetching `/index.html`: normally you have a script tag here\n- Fetching `/assets`: it's common to have a `assets` directory when you have JS files and CSS files in a different directory and the directory listing feature tells the attacker the list of files\n- Connecting `/esbuild` SSE endpoint: the SSE endpoint sends the URL path of the changed files when the file is changed (`new EventSource('/esbuild').addEventListener('change', e =\u003e console.log(e.type, e.data))`)\n- Fetching URLs in the known file: once the attacker knows one file, the attacker can know the URLs imported from that file\n\nThe scenario above fetches the compiled content, but if the victim has the source map option enabled, the attacker can also get the non-compiled content by fetching the source map file.\n\n### PoC\n\n1. Download [reproduction.zip](https://github.com/user-attachments/files/18561484/reproduction.zip)\n2. Extract it and move to that directory\n1. Run `npm i`\n1. Run `npm run watch`\n1. Run `fetch('http://127.0.0.1:8000/app.js').then(r =\u003e r.text()).then(content =\u003e console.log(content))` in a different website's dev tools.\n\n![image](https://github.com/user-attachments/assets/08fc2e4d-e1ec-44ca-b0ea-78a73c3c40e9)\n\n### Impact\n\nUsers using the serve feature may get the source code stolen by malicious websites.",
+          "Severity": "MEDIUM",
+          "VendorSeverity": {
+            "ghsa": 2
+          },
+          "CVSS": {
+            "ghsa": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:N/A:N",
+              "V3Score": 5.3
+            }
+          },
+          "References": [
+            "https://github.com/evanw/esbuild",
+            "https://github.com/evanw/esbuild/commit/de85afd65edec9ebc44a11e245fd9e9a2e99760d",
+            "https://github.com/evanw/esbuild/security/advisories/GHSA-67mh-4wv8-2f99"
+          ],
+          "PublishedDate": "2025-02-10T17:48:07Z",
+          "LastModifiedDate": "2025-02-10T17:48:08Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-67213",
+          "VendorIDs": [
+            "GHSA-2v37-7h3g-55p8"
+          ],
+          "PkgID": "nanoid@3.3.8",
+          "PkgName": "nanoid",
+          "PkgIdentifier": {
+            "PURL": "pkg:npm/nanoid@3.3.8",
+            "UID": "6b1fc5559f3671d9",
+            "BOMRef": "pkg:npm/nanoid@3.3.8?package-id=097918cb23d496df"
+          },
+          "InstalledVersion": "3.3.8",
+          "FixedVersion": "3.3.18, 5.1.6",
+          "Status": "fixed",
+          "SeveritySource": "ghsa",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-67213",
+          "DataSource": {
+            "ID": "ghsa",
+            "Name": "GitHub Security Advisory npm",
+            "URL": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Anpm"
+          },
+          "Fingerprint": "sha256:7a8812750fc6b14cbcf35a8d07314714690069f2d820adda808109e79aac8367",
+          "Title": "nanoid: nanoid: Denial of Service via infinite loop in random ID generation",
+          "Description": "nanoid (Nano ID) before 5.1.6 contains an infinite loop in the customAlphabet and customRandom functions. When these functions are configured with a size of 0, the internal generation loop never satisfies its exit condition and spins indefinitely, hanging the calling thread. An application that passes an unvalidated, attacker-controlled size of 0 to these functions is exposed to a denial-of-service condition.",
+          "Severity": "HIGH",
+          "CweIDs": [
+            "CWE-835"
+          ],
+          "VendorSeverity": {
+            "ghsa": 3,
+            "nvd": 3,
+            "redhat": 3
+          },
+          "CVSS": {
+            "ghsa": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H",
+              "V40Vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
+              "V3Score": 5.9,
+              "V40Score": 8.2
+            },
+            "nvd": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+              "V3Score": 7.5
+            },
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+              "V3Score": 7.5
+            }
+          },
+          "References": [
+            "https://access.redhat.com/security/cve/CVE-2026-67213",
+            "https://advisory.echohq.com/cve/CVE-2026-67213",
+            "https://github.com/ai/nanoid",
+            "https://github.com/ai/nanoid/commit/cb3626d0f3342fdf179cd425fd9c4fbb92c7d0e7",
+            "https://github.com/ai/nanoid/commit/e10f8d40ce9d1ab47f66d65a16b48086432730d0",
+            "https://github.com/ai/nanoid/commit/f9d13f150847d117877adee3460a46eceb0cf49b",
+            "https://github.com/ai/nanoid/releases/tag/3.3.17",
+            "https://github.com/ai/nanoid/releases/tag/3.3.18",
+            "https://github.com/ai/nanoid/releases/tag/5.1.6",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-67213",
+            "https://www.cve.org/CVERecord?id=CVE-2026-67213",
+            "https://www.vulncheck.com/advisories/nanoid-before-infinite-loop-via-zero-size-in-customalphabet-and-customrandom"
+          ],
+          "PublishedDate": "2026-07-29T14:16:34.89Z",
+          "LastModifiedDate": "2026-10-23T23:10:00.157Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-67214",
+          "VendorIDs": [
+            "GHSA-28wg-ghj8-5hjv"
+          ],
+          "PkgID": "nanoid@3.3.8",
+          "PkgName": "nanoid",
+          "PkgIdentifier": {
+            "PURL": "pkg:npm/nanoid@3.3.8",
+            "UID": "6b1fc5559f3671d9",
+            "BOMRef": "pkg:npm/nanoid@3.3.8?package-id=097918cb23d496df"
+          },
+          "InstalledVersion": "3.3.8",
+          "FixedVersion": "3.3.16, 5.1.16",
+          "Status": "fixed",
+          "SeveritySource": "ghsa",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-67214",
+          "DataSource": {
+            "ID": "ghsa",
+            "Name": "GitHub Security Advisory npm",
+            "URL": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Anpm"
+          },
+          "Fingerprint": "sha256:3596b6216503ace1876968acb340e0a2e521363f8988b2b4001efb2cbcc95408",
+          "Title": "nanoid: nanoid: Denial of Service via negative size input in non-secure module functions",
+          "Description": "nanoid (Nano ID) before 3.3.16 and 5.1.16 contains an infinite loop in the customAlphabet and nanoid functions of its non-secure module (nanoid/non-secure). When these functions are given a negative size, the loop counter is decremented from a negative value and never reaches its termination condition, spinning indefinitely and hanging the calling thread. An application that passes an unvalidated, attacker-controlled negative size to these functions is exposed to a denial-of-service condition.",
+          "Severity": "HIGH",
+          "CweIDs": [
+            "CWE-835"
+          ],
+          "VendorSeverity": {
+            "ghsa": 3,
+            "nvd": 3,
+            "redhat": 3
+          },
+          "CVSS": {
+            "ghsa": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H",
+              "V40Vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
+              "V3Score": 5.9,
+              "V40Score": 8.2
+            },
+            "nvd": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+              "V3Score": 7.5
+            },
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+              "V3Score": 7.5
+            }
+          },
+          "References": [
+            "https://access.redhat.com/security/cve/CVE-2026-67214",
+            "https://advisory.echohq.com/cve/CVE-2026-67214",
+            "https://github.com/ai/nanoid",
+            "https://github.com/ai/nanoid/commit/6ccc67bbaba71d3d77a21d9b636f4171a268ce49",
+            "https://github.com/ai/nanoid/commit/e835c9b71eab832bc6106944bdd26ea96cf2c66d",
+            "https://github.com/ai/nanoid/pull/600",
+            "https://github.com/ai/nanoid/pull/601",
+            "https://github.com/ai/nanoid/releases/tag/3.3.16",
+            "https://github.com/ai/nanoid/releases/tag/5.1.16",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-67214",
+            "https://www.cve.org/CVERecord?id=CVE-2026-67214",
+            "https://www.vulncheck.com/advisories/nanoid-before-infinite-loop-via-negative-size-in-non-secure-module"
+          ],
+          "PublishedDate": "2026-07-29T14:16:35.043Z",
+          "LastModifiedDate": "2026-10-29T21:17:29.87Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-73086",
+          "VendorIDs": [
+            "GHSA-xwg4-73v4-xw9w"
+          ],
+          "PkgID": "nanoid@3.3.8",
+          "PkgName": "nanoid",
+          "PkgIdentifier": {
+            "PURL": "pkg:npm/nanoid@3.3.8",
+            "UID": "6b1fc5559f3671d9",
+            "BOMRef": "pkg:npm/nanoid@3.3.8?package-id=097918cb23d496df"
+          },
+          "InstalledVersion": "3.3.8",
+          "FixedVersion": "3.3.12, 5.1.11",
+          "Status": "fixed",
+          "SeveritySource": "ghsa",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-73086",
+          "DataSource": {
+            "ID": "ghsa",
+            "Name": "GitHub Security Advisory npm",
+            "URL": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Anpm"
+          },
+          "Fingerprint": "sha256:5f0ac2151bdb0bc393d79f8fa783b78b4835a40fdce1ac00649fa8ab9827afdd",
+          "Title": "nanoid: nanoid: Predictable ID generation due to integer overflow",
+          "Description": "nanoid is a secure, URL-friendly, unique string ID generator for JavaScript. Prior to versions 3.3.12 and 5.1.11, the nanoid(size) function in index.js and index.cjs coerces the user-influenced size parameter to a signed 32-bit integer, allowing a value of 2147483648 to become -2147483648 and corrupt the process-wide CSPRNG poolOffset in fillPool(), which causes subsequent session tokens, CSRF tokens, API keys, and unique identifiers to become the deterministic string \"uuuuuuuuuuuuuuuuuuuuu\" until the process restarts. This issue is fixed in versions 3.3.12 and 5.1.11.",
+          "Severity": "HIGH",
+          "CweIDs": [
+            "CWE-190"
+          ],
+          "VendorSeverity": {
+            "ghsa": 3,
+            "redhat": 3
+          },
+          "CVSS": {
+            "ghsa": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N",
+              "V3Score": 7.4
+            },
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N",
+              "V3Score": 7.4
+            }
+          },
+          "References": [
+            "https://access.redhat.com/security/cve/CVE-2026-73086",
+            "https://advisory.echohq.com/cve/CVE-2026-73086",
+            "https://github.com/advisories/GHSA-xwg4-73v4-xw9w",
+            "https://github.com/ai/nanoid",
+            "https://github.com/ai/nanoid/commit/7087969281cab8ba8ae3babf1894e819068b3bb4",
+            "https://github.com/ai/nanoid/commit/821dfed7b5db7f88e92f56c60eef32c8135077c3",
+            "https://github.com/ai/nanoid/commit/b0036ed60dc9facd7f1191a50dfb3076500202ac",
+            "https://github.com/ai/nanoid/releases/tag/3.3.12",
+            "https://github.com/ai/nanoid/releases/tag/5.1.11",
+            "https://github.com/ai/nanoid/security/advisories/GHSA-xwg4-73v4-xw9w",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-73086",
+            "https://www.cve.org/CVERecord?id=CVE-2026-73086"
+          ],
+          "PublishedDate": "2026-08-11T17:19:16.69Z",
+          "LastModifiedDate": "2026-10-24T15:10:00.19Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-45623",
+          "VendorIDs": [
+            "GHSA-6g55-p6wh-862q"
+          ],
+          "PkgID": "postcss@8.4.49",
+          "PkgName": "postcss",
+          "PkgIdentifier": {
+            "PURL": "pkg:npm/postcss@8.4.49",
+            "UID": "e20c0bd5be4c3c72",
+            "BOMRef": "pkg:npm/postcss@8.4.49?package-id=95ef6a2e390a9b4c"
+          },
+          "InstalledVersion": "8.4.49",
+          "FixedVersion": "8.5.12",
+          "Status": "fixed",
+          "SeveritySource": "ghsa",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-45623",
+          "DataSource": {
+            "ID": "ghsa",
+            "Name": "GitHub Security Advisory npm",
+            "URL": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Anpm"
+          },
+          "Fingerprint": "sha256:9bcc895acd020b00d66b062a209cbca92c3aed289d45dbbd49fe2a2a76f33f71",
+          "Title": "postcss: PostCSS: Information disclosure and denial of service via crafted CSS input",
+          "Description": "PostCSS takes a CSS file and provides an API to analyze and modify its rules by transforming the rules into an Abstract Syntax Tree. In versions 8.5.11 and prior, the PreviousMap parses the /*# sourceMappingURL=PATH */ comment from any CSS string passed to process() and dereferences PATH against the local filesystem with no scheme, allowlist, or traversal check. An attacker who controls the CSS input can cause the host process to read any file readable by Node and leak the first ~10 bytes of its content through the resulting JSON.parse SyntaxError message. The bug also yields a precise file-existence oracle and a controllable-read primitive that may be combined with large-file targets for DoS. The behaviour is triggered with PostCSS's default options — no from, no map, no plugins required — and is therefore reachable from any pipeline that runs untrusted CSS through PostCSS (CMS themes, user-uploaded styles, browser-extension/userstyle processors, build pipelines for third-party packages, blog comment renderers, etc.). This issue has been fixed in version 8.5.12.",
+          "Severity": "HIGH",
+          "CweIDs": [
+            "CWE-22",
+            "CWE-200"
+          ],
+          "VendorSeverity": {
+            "ghsa": 3,
+            "nvd": 4,
+            "redhat": 2,
+            "ubuntu": 2
+          },
+          "CVSS": {
+            "ghsa": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+              "V3Score": 7.5
+            },
+            "nvd": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:H",
+              "V3Score": 9.1
+            },
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+              "V3Score": 7.5
+            }
+          },
+          "References": [
+            "https://access.redhat.com/security/cve/CVE-2026-45623",
+            "https://advisory.echohq.com/cve/CVE-2026-45623",
+            "https://github.com/advisories/GHSA-6g55-p6wh-862q",
+            "https://github.com/postcss/postcss",
+            "https://github.com/postcss/postcss/commit/aaec7b78b3ce2792585b4b300ef1bd5dd5b3e8ad",
+            "https://github.com/postcss/postcss/commit/c64b7488d2731dfa16213739b42c34faf5a9eba3",
+            "https://github.com/postcss/postcss/releases/tag/8.5.12",
+            "https://github.com/postcss/postcss/security/advisories/GHSA-6g55-p6wh-862q",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-45623",
+            "https://ubuntu.com/security/notices/USN-9386-1",
+            "https://www.cve.org/CVERecord?id=CVE-2026-45623"
+          ],
+          "PublishedDate": "2026-07-27T18:16:55.13Z",
+          "LastModifiedDate": "2026-08-07T00:13:41.957Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-73646",
+          "VendorIDs": [
+            "GHSA-r28c-9q8g-f849"
+          ],
+          "PkgID": "postcss@8.4.49",
+          "PkgName": "postcss",
+          "PkgIdentifier": {
+            "PURL": "pkg:npm/postcss@8.4.49",
+            "UID": "e20c0bd5be4c3c72",
+            "BOMRef": "pkg:npm/postcss@8.4.49?package-id=95ef6a2e390a9b4c"
+          },
+          "InstalledVersion": "8.4.49",
+          "FixedVersion": "8.5.18",
+          "Status": "fixed",
+          "SeveritySource": "ghsa",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-73646",
+          "DataSource": {
+            "ID": "ghsa",
+            "Name": "GitHub Security Advisory npm",
+            "URL": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Anpm"
+          },
+          "Fingerprint": "sha256:81b397d1d0888c4c91215ae0389d0c43b5c8fcdf988eb094b433b3e2e1ae773e",
+          "Title": "postcss: PostCSS: Information disclosure via path traversal in source map auto-loading",
+          "Description": "PostCSS takes a CSS file and provides an API to analyze and modify its rules by transforming the rules into an Abstract Syntax Tree. Prior to 8.5.18, lib/previous-map.js loadMap() passes attacker-controlled sourceMappingURL values to join(dirname(opts.from), annotation), and loadFile() permits traversed or absolute .map paths, allowing untrusted CSS processed without map: false to disclose sourcesContent from arbitrary reachable .map files through result.map. This issue is fixed in version 8.5.18.",
+          "Severity": "HIGH",
+          "CweIDs": [
+            "CWE-22"
+          ],
+          "VendorSeverity": {
+            "ghsa": 3,
+            "redhat": 3
+          },
+          "CVSS": {
+            "ghsa": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+              "V3Score": 7.5
+            },
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+              "V3Score": 7.5
+            }
+          },
+          "References": [
+            "https://access.redhat.com/security/cve/CVE-2026-73646",
+            "https://advisory.echohq.com/cve/CVE-2026-73646",
+            "https://github.com/postcss/postcss",
+            "https://github.com/postcss/postcss/commit/95663d3eb7ba26f4854dd19d3b4f4425760cf56c",
+            "https://github.com/postcss/postcss/releases/tag/8.5.18",
+            "https://github.com/postcss/postcss/security/advisories/GHSA-r28c-9q8g-f849",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-73646",
+            "https://www.cve.org/CVERecord?id=CVE-2026-73646"
+          ],
+          "PublishedDate": "2026-08-17T16:17:47.257Z",
+          "LastModifiedDate": "2026-09-18T20:05:53.723Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-41305",
+          "VendorIDs": [
+            "GHSA-qx2v-qp2m-jg93"
+          ],
+          "PkgID": "postcss@8.4.49",
+          "PkgName": "postcss",
+          "PkgIdentifier": {
+            "PURL": "pkg:npm/postcss@8.4.49",
+            "UID": "e20c0bd5be4c3c72",
+            "BOMRef": "pkg:npm/postcss@8.4.49?package-id=95ef6a2e390a9b4c"
+          },
+          "InstalledVersion": "8.4.49",
+          "FixedVersion": "8.5.10",
+          "Status": "fixed",
+          "SeveritySource": "ghsa",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-41305",
+          "DataSource": {
+            "ID": "ghsa",
+            "Name": "GitHub Security Advisory npm",
+            "URL": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Anpm"
+          },
+          "Fingerprint": "sha256:438989019d2fe8eb6b238660f4b0de9fba8b776154a079fe57d43ea59c9a145e",
+          "Title": "postcss: PostCSS: Cross-Site Scripting (XSS) via improper escaping of style closing tags",
+          "Description": "PostCSS takes a CSS file and provides an API to analyze and modify its rules by transforming the rules into an Abstract Syntax Tree. Versions prior to 8.5.10 do not escape `\u003c/style\u003e` sequences when stringifying CSS ASTs. When user-submitted CSS is parsed and re-stringified for embedding in HTML `\u003cstyle\u003e` tags, `\u003c/style\u003e` in CSS values breaks out of the style context, enabling XSS. Version 8.5.10 fixes the issue.",
+          "Severity": "MEDIUM",
+          "CweIDs": [
+            "CWE-79"
+          ],
+          "VendorSeverity": {
+            "ghsa": 2,
+            "redhat": 2
+          },
+          "CVSS": {
+            "ghsa": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N",
+              "V3Score": 6.1
+            },
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N",
+              "V3Score": 6.1
+            }
+          },
+          "References": [
+            "https://access.redhat.com/security/cve/CVE-2026-41305",
+            "https://advisory.echohq.com/cve/CVE-2026-41305",
+            "https://github.com/advisories/GHSA-qx2v-qp2m-jg93",
+            "https://github.com/postcss/postcss",
+            "https://github.com/postcss/postcss/releases/tag/8.5.10",
+            "https://github.com/postcss/postcss/security/advisories/GHSA-qx2v-qp2m-jg93",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-41305",
+            "https://www.cve.org/CVERecord?id=CVE-2026-41305"
+          ],
+          "PublishedDate": "2026-04-24T03:16:11.547Z",
+          "LastModifiedDate": "2026-06-17T10:46:28.7Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-69153",
+          "VendorIDs": [
+            "GHSA-fxqj-rqcc-2cmp"
+          ],
+          "PkgID": "postcss@8.4.49",
+          "PkgName": "postcss",
+          "PkgIdentifier": {
+            "PURL": "pkg:npm/postcss@8.4.49",
+            "UID": "e20c0bd5be4c3c72",
+            "BOMRef": "pkg:npm/postcss@8.4.49?package-id=95ef6a2e390a9b4c"
+          },
+          "InstalledVersion": "8.4.49",
+          "FixedVersion": "8.5.23",
+          "Status": "fixed",
+          "SeveritySource": "ghsa",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-69153",
+          "DataSource": {
+            "ID": "ghsa",
+            "Name": "GitHub Security Advisory npm",
+            "URL": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Anpm"
+          },
+          "Fingerprint": "sha256:93a00d3ca8d44d062d24f3f3b61e21494df2e626069c725c243667547aceb145",
+          "Title": "postcss: PostCSS: Information disclosure via crafted sourceMappingURL",
+          "Description": "PostCSS takes a CSS file and provides an API to analyze and modify its rules by transforming the rules into an Abstract Syntax Tree. Prior to 8.5.19, if from is unset, an attacker can cause PreviousMap.loadFile() to read an unintended source-map file by supplying an absolute or directory-traversal sourceMappingURL. The resulting map’s sources and sourcesContent may then be exposed to the application. This issue is fixed in version 8.5.19.",
+          "Severity": "MEDIUM",
+          "CweIDs": [
+            "CWE-22",
+            "CWE-200"
+          ],
+          "VendorSeverity": {
+            "ghsa": 2,
+            "nvd": 2,
+            "redhat": 2
+          },
+          "CVSS": {
+            "ghsa": {
+              "V40Vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N",
+              "V40Score": 6.3
+            },
+            "nvd": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N",
+              "V3Score": 5.3
+            },
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N",
+              "V3Score": 5.3
+            }
+          },
+          "References": [
+            "https://access.redhat.com/security/cve/CVE-2026-69153",
+            "https://advisory.echohq.com/cve/CVE-2026-69153",
+            "https://github.com/postcss/postcss",
+            "https://github.com/postcss/postcss/commit/7beca139e70f9075c6b19700fcb00dd8033e5da8",
+            "https://github.com/postcss/postcss/releases/tag/8.5.19",
+            "https://github.com/postcss/postcss/security/advisories/GHSA-fxqj-rqcc-2cmp",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-69153",
+            "https://www.cve.org/CVERecord?id=CVE-2026-69153"
+          ],
+          "PublishedDate": "2026-08-03T17:16:46.127Z",
+          "LastModifiedDate": "2026-08-05T14:58:45.517Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-27606",
+          "VendorIDs": [
+            "GHSA-mw96-cpmx-2vgc"
+          ],
+          "PkgID": "rollup@4.28.1",
+          "PkgName": "rollup",
+          "PkgIdentifier": {
+            "PURL": "pkg:npm/rollup@4.28.1",
+            "UID": "ad65f22905ac1a8",
+            "BOMRef": "pkg:npm/rollup@4.28.1?package-id=02ccc3f8500ba113"
+          },
+          "InstalledVersion": "4.28.1",
+          "FixedVersion": "2.80.0, 3.30.0, 4.59.0",
+          "Status": "fixed",
+          "SeveritySource": "ghsa",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-27606",
+          "DataSource": {
+            "ID": "ghsa",
+            "Name": "GitHub Security Advisory npm",
+            "URL": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Anpm"
+          },
+          "Fingerprint": "sha256:1d806bad35680cf400051dfce0d1ae08823c317c2763a822c6c04645726e62be",
+          "Title": "rollup: Rollup: Remote Code Execution via Path Traversal Vulnerability",
+          "Description": "Rollup is a module bundler for JavaScript. Versions prior to 2.80.0, 3.30.0, and 4.59.0 of the Rollup module bundler (specifically v4.x and present in current source) is vulnerable to an Arbitrary File Write via Path Traversal. Insecure file name sanitization in the core engine allows an attacker to control output filenames (e.g., via CLI named inputs, manual chunk aliases, or malicious plugins) and use traversal sequences (`../`) to overwrite files anywhere on the host filesystem that the build process has permissions for. This can lead to persistent Remote Code Execution (RCE) by overwriting critical system or user configuration files. Versions 2.80.0, 3.30.0, and 4.59.0 contain a patch for the issue.",
+          "Severity": "HIGH",
+          "CweIDs": [
+            "CWE-22"
+          ],
+          "VendorSeverity": {
+            "ghsa": 3,
+            "nvd": 4,
+            "redhat": 3
+          },
+          "CVSS": {
+            "ghsa": {
+              "V40Vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:P",
+              "V40Score": 8.8
+            },
+            "nvd": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+              "V3Score": 9.8
+            },
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+              "V3Score": 9.1
+            }
+          },
+          "References": [
+            "https://access.redhat.com/errata/RHSA-2026:10175",
+            "https://access.redhat.com/errata/RHSA-2026:13508",
+            "https://access.redhat.com/errata/RHSA-2026:13512",
+            "https://access.redhat.com/errata/RHSA-2026:13545",
+            "https://access.redhat.com/errata/RHSA-2026:5132",
+            "https://access.redhat.com/errata/RHSA-2026:5649",
+            "https://access.redhat.com/errata/RHSA-2026:5665",
+            "https://access.redhat.com/errata/RHSA-2026:6174",
+            "https://access.redhat.com/errata/RHSA-2026:6802",
+            "https://access.redhat.com/errata/RHSA-2026:8483",
+            "https://access.redhat.com/security/cve/CVE-2026-27606",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2442530",
+            "https://github.com/rollup/rollup",
+            "https://github.com/rollup/rollup/commit/c60770d7aaf750e512c1b2774989ea4596e660b2",
+            "https://github.com/rollup/rollup/commit/c8cf1f9c48c516285758c1e11f08a54f304fd44e",
+            "https://github.com/rollup/rollup/commit/d6dee5e99bb82aac0bee1df4ab9efbde455452c3",
+            "https://github.com/rollup/rollup/releases/tag/v2.80.0",
+            "https://github.com/rollup/rollup/releases/tag/v3.30.0",
+            "https://github.com/rollup/rollup/releases/tag/v4.59.0",
+            "https://github.com/rollup/rollup/security/advisories/GHSA-mw96-cpmx-2vgc",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-27606",
+            "https://security.access.redhat.com/data/csaf/v2/vex/2026/cve-2026-27606.json",
+            "https://www.cve.org/CVERecord?id=CVE-2026-27606"
+          ],
+          "PublishedDate": "2026-02-25T03:16:04.603Z",
+          "LastModifiedDate": "2026-09-10T13:18:01.097Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-93749",
+          "VendorIDs": [
+            "GHSA-68fv-2mgg-jv7q"
+          ],
+          "PkgID": "source-map-js@1.2.1",
+          "PkgName": "source-map-js",
+          "PkgIdentifier": {
+            "PURL": "pkg:npm/source-map-js@1.2.1",
+            "UID": "45c5dc3204bf1f92",
+            "BOMRef": "pkg:npm/source-map-js@1.2.1?package-id=ed8f94dc5ea4d45a"
+          },
+          "InstalledVersion": "1.2.1",
+          "FixedVersion": "1.2.2",
+          "Status": "fixed",
+          "SeveritySource": "ghsa",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-93749",
+          "DataSource": {
+            "ID": "ghsa",
+            "Name": "GitHub Security Advisory npm",
+            "URL": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Anpm"
+          },
+          "Fingerprint": "sha256:1d120fd9b729fa14f9740871710709e37a3deb7c170cab4d09a9d005634e821e",
+          "Title": "source-map-js: source-map-js: Denial of Service via malformed indexed source maps",
+          "Description": "source-map-js through 1.2.1 fails to validate the per-section offset line value in indexed source maps, allowing attackers to specify arbitrary numeric values. Attackers can supply extremely large offset line values that cause synchronous event loop blocking for extended periods, preventing the service from handling other requests.",
+          "Severity": "HIGH",
+          "CweIDs": [
+            "CWE-1284"
+          ],
+          "VendorSeverity": {
+            "amazon": 3,
+            "ghsa": 3,
+            "oracle-oval": 4,
+            "redhat": 3,
+            "rocky": 4
+          },
+          "CVSS": {
+            "ghsa": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+              "V40Vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
+              "V3Score": 7.5,
+              "V40Score": 8.7
+            },
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+              "V3Score": 7.5
+            }
+          },
+          "References": [
+            "https://access.redhat.com/errata/RHSA-2026:98613",
+            "https://access.redhat.com/security/cve/CVE-2026-93749",
+            "https://advisory.echohq.com/cve/CVE-2026-93749",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2538368",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2542700",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2542707",
+            "https://creativecommons.org/licenses/by/4.0/",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2023-54404",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-102276",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-102278",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-93749",
+            "https://errata.rockylinux.org/RLSA-2026:98613",
+            "https://github.com/7rulnik/source-map-js",
+            "https://github.com/7rulnik/source-map-js/blob/c1cd8904bb7bd0c7fb5879fcda48134d82a27934/lib/source-node.js#L115-L118",
+            "https://github.com/7rulnik/source-map-js/commit/cf7658058ceeaa8619d5ae0ec90be6905209d016",
+            "https://github.com/7rulnik/source-map-js/issues/76",
+            "https://github.com/7rulnik/source-map-js/pull/79",
+            "https://github.com/7rulnik/source-map-js/releases/tag/v1.2.2",
+            "https://linux.oracle.com/cve/CVE-2026-93749.html",
+            "https://linux.oracle.com/errata/ELSA-2026-98613.html",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-93749",
+            "https://www.cve.org/CVERecord?id=CVE-2026-93749",
+            "https://www.vulncheck.com/advisories/source-map-js-through-1.2.1-event-loop-denial-of-service"
+          ],
+          "PublishedDate": "2026-09-18T18:18:33.48Z",
+          "LastModifiedDate": "2026-09-22T20:25:55.87Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-112942",
+          "VendorIDs": [
+            "GHSA-587h-7wmj-h5pm"
+          ],
+          "PkgID": "vite@5.4.21",
+          "PkgName": "vite",
+          "PkgIdentifier": {
+            "PURL": "pkg:npm/vite@5.4.21",
+            "UID": "c33224fbbbcbb56a",
+            "BOMRef": "pkg:npm/vite@5.4.21?package-id=4010d014d34adb89"
+          },
+          "InstalledVersion": "5.4.21",
+          "FixedVersion": "8.3.3, 8.2.4, 8.1.6, 7.3.7, 6.4.4",
+          "Status": "fixed",
+          "SeveritySource": "ghsa",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-112942",
+          "DataSource": {
+            "ID": "ghsa",
+            "Name": "GitHub Security Advisory npm",
+            "URL": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Anpm"
+          },
+          "Fingerprint": "sha256:7aa225c4b3015cc2016d40378a4f8eb86b68463417fed8b6055edd244dca19f4",
+          "Title": "launch-editor: launch-editor: Command injection via improper file path validation",
+          "Description": "launch-editor allows users to open files with line numbers in editor from Node.js. Prior to 2.14.2, launch-editor-middleware processes an attacker-controlled Windows file argument where the file argument ends in a parent-directory component plus a line-and-column suffix: the path is resolved while the suffix is still present, and launch-editor removes the suffix before its existsSync check, leaving the existing parent directory for existsSync and allowing the attacker-controlled file argument to pass filename existence validation without requiring the malicious filename to exist. The bypass can lead to OS command injection when combined with the separately described Windows percent-expansion flaw. This issue is fixed in version 2.14.2.",
+          "Severity": "HIGH",
+          "CweIDs": [
+            "CWE-77"
+          ],
+          "VendorSeverity": {
+            "ghsa": 3,
+            "redhat": 3
+          },
+          "CVSS": {
+            "ghsa": {
+              "V40Vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:A/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+              "V40Score": 7.5
+            },
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+              "V3Score": 8.8
+            }
+          },
+          "References": [
+            "https://access.redhat.com/security/cve/CVE-2026-112942",
+            "https://advisory.echohq.com/cve/CVE-2026-112942",
+            "https://github.com/vitejs/launch-editor",
+            "https://github.com/vitejs/launch-editor/commit/f13cd835d4b8e860b1d4d080ad8a490cc2463679",
+            "https://github.com/vitejs/launch-editor/releases/tag/v2.14.2",
+            "https://github.com/vitejs/launch-editor/security/advisories/GHSA-587h-7wmj-h5pm",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-112942",
+            "https://www.cve.org/CVERecord?id=CVE-2026-112942"
+          ],
+          "PublishedDate": "2026-10-20T15:17:17.23Z",
+          "LastModifiedDate": "2026-10-21T16:17:15.207Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-112943",
+          "VendorIDs": [
+            "GHSA-698v-4r3x-3vcv"
+          ],
+          "PkgID": "vite@5.4.21",
+          "PkgName": "vite",
+          "PkgIdentifier": {
+            "PURL": "pkg:npm/vite@5.4.21",
+            "UID": "c33224fbbbcbb56a",
+            "BOMRef": "pkg:npm/vite@5.4.21?package-id=4010d014d34adb89"
+          },
+          "InstalledVersion": "5.4.21",
+          "FixedVersion": "8.3.3, 8.2.4, 8.1.6, 7.3.7, 6.4.4",
+          "Status": "fixed",
+          "SeveritySource": "ghsa",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-112943",
+          "DataSource": {
+            "ID": "ghsa",
+            "Name": "GitHub Security Advisory npm",
+            "URL": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Anpm"
+          },
+          "Fingerprint": "sha256:e58d717c99e475e46ff0f86256c1e8958eb176036c78cb9d17e0b87983061364",
+          "Title": "launch-editor: launch-editor: Arbitrary code execution via improper argument escaping on Windows",
+          "Description": "launch-editor allows users to open files with line numbers in editor from Node.js. Prior to 2.14.2, launch-editor did not escape % on Windows when passing an argument to cmd. When an environment variable contained a malicious value, it was possible that that content to be executed. This vulnerability is fixed in 2.14.2.",
+          "Severity": "MEDIUM",
+          "CweIDs": [
+            "CWE-78"
+          ],
+          "VendorSeverity": {
+            "ghsa": 2,
+            "redhat": 3
+          },
+          "CVSS": {
+            "ghsa": {
+              "V40Vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N",
+              "V40Score": 6.3
+            },
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+              "V3Score": 8.1
+            }
+          },
+          "References": [
+            "https://access.redhat.com/security/cve/CVE-2026-112943",
+            "https://advisory.echohq.com/cve/CVE-2026-112943",
+            "https://github.com/vitejs/launch-editor",
+            "https://github.com/vitejs/launch-editor/commit/3c2f9bf2ff8fe63d056a8f9cc52d825b66ca79fc",
+            "https://github.com/vitejs/launch-editor/pull/155",
+            "https://github.com/vitejs/launch-editor/releases/tag/v2.14.2",
+            "https://github.com/vitejs/launch-editor/security/advisories/GHSA-698v-4r3x-3vcv",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-112943",
+            "https://www.cve.org/CVERecord?id=CVE-2026-112943"
+          ],
+          "PublishedDate": "2026-10-20T15:17:17.643Z",
+          "LastModifiedDate": "2026-10-20T19:55:49.343Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-112944",
+          "VendorIDs": [
+            "GHSA-r825-w8mm-5pxw"
+          ],
+          "PkgID": "vite@5.4.21",
+          "PkgName": "vite",
+          "PkgIdentifier": {
+            "PURL": "pkg:npm/vite@5.4.21",
+            "UID": "c33224fbbbcbb56a",
+            "BOMRef": "pkg:npm/vite@5.4.21?package-id=4010d014d34adb89"
+          },
+          "InstalledVersion": "5.4.21",
+          "FixedVersion": "8.3.3, 8.2.4, 8.1.6, 7.3.7, 6.4.4",
+          "Status": "fixed",
+          "SeveritySource": "ghsa",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-112944",
+          "DataSource": {
+            "ID": "ghsa",
+            "Name": "GitHub Security Advisory npm",
+            "URL": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Anpm"
+          },
+          "Fingerprint": "sha256:f7168793ae669fe347f73eaa5368e1eeb49dd5b3486ab1761dc9ca378b646708",
+          "Title": "launch-editor: launch-editor: Arbitrary command execution via improper filename handling",
+          "Description": "launch-editor allows users to open files with line numbers in editor from Node.js. Prior to 2.14.2, when an attacker can create a filesystem entry beginning with plus or minus in the working directory, an affected editor is selected, and the path can remain relative or is converted to a relative WSL path, launchEditor forwards the path without forcing it to be interpreted as a positional filename. Editor option parsing then treats the attacker-controlled filename as a command-line flag, which can cause unintended file overwrite or arbitrary command execution by the selected editor. The affected editors are Vim and gVim, MacVim, Emacs and Emacsclient, and Notepad++ when a plugin exposes dangerous operations; WSL path conversion keeps Vite and newer middleware callers exposed. This issue is fixed in version 2.14.2.",
+          "Severity": "MEDIUM",
+          "CweIDs": [
+            "CWE-88"
+          ],
+          "VendorSeverity": {
+            "ghsa": 2,
+            "redhat": 2
+          },
+          "CVSS": {
+            "ghsa": {
+              "V40Vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N",
+              "V40Score": 6.3
+            },
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:R/S:U/C:H/I:H/A:H",
+              "V3Score": 6.7
+            }
+          },
+          "References": [
+            "https://access.redhat.com/security/cve/CVE-2026-112944",
+            "https://advisory.echohq.com/cve/CVE-2026-112944",
+            "https://github.com/vitejs/launch-editor",
+            "https://github.com/vitejs/launch-editor/commit/f6e6701bb1f16f2dd242b321374f1b6cca6eb6d4",
+            "https://github.com/vitejs/launch-editor/pull/156",
+            "https://github.com/vitejs/launch-editor/releases/tag/v2.14.2",
+            "https://github.com/vitejs/launch-editor/security/advisories/GHSA-r825-w8mm-5pxw",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-112944",
+            "https://www.cve.org/CVERecord?id=CVE-2026-112944"
+          ],
+          "PublishedDate": "2026-10-20T15:17:17.793Z",
+          "LastModifiedDate": "2026-10-20T19:55:49.343Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-112946",
+          "VendorIDs": [
+            "GHSA-rq7h-c2jc-7f22"
+          ],
+          "PkgID": "vite@5.4.21",
+          "PkgName": "vite",
+          "PkgIdentifier": {
+            "PURL": "pkg:npm/vite@5.4.21",
+            "UID": "c33224fbbbcbb56a",
+            "BOMRef": "pkg:npm/vite@5.4.21?package-id=4010d014d34adb89"
+          },
+          "InstalledVersion": "5.4.21",
+          "FixedVersion": "8.3.3, 8.2.4, 8.1.6, 7.3.7, 6.4.4",
+          "Status": "fixed",
+          "SeveritySource": "ghsa",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-112946",
+          "DataSource": {
+            "ID": "ghsa",
+            "Name": "GitHub Security Advisory npm",
+            "URL": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Anpm"
+          },
+          "Fingerprint": "sha256:55b57506134f3dadd38f856c9a5de36734e85aaf25136614103f92bd95deadaa",
+          "Title": "vite: Vite: Information disclosure via improper module path handling",
+          "Description": "Vite is a frontend tooling framework for JavaScript. Prior to 6.4.4, 7.3.7, 8.1.6, 8.2.4, and 8.3.3, import analysis can record a root-relative browser URL in safeModulePaths instead of the cleaned resolved module identifier. On a network-accessible, non-Windows development server, an imported project file whose URL matches an absolute host path can authorize a later raw-filesystem request for that host file, provided server.fs.deny does not block it. The request can disclose the matching file outside the project root, but it does not allow arbitrary path traversal because the host path must correspond to a project-relative URL authorized by the application graph. This issue is fixed in versions 6.4.4, 7.3.7, 8.1.6, 8.2.4, and 8.3.3.",
+          "Severity": "MEDIUM",
+          "CweIDs": [
+            "CWE-22",
+            "CWE-284"
+          ],
+          "VendorSeverity": {
+            "ghsa": 2,
+            "redhat": 1
+          },
+          "CVSS": {
+            "ghsa": {
+              "V40Vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N",
+              "V40Score": 6.3
+            },
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:N/A:N",
+              "V3Score": 3.7
+            }
+          },
+          "References": [
+            "https://access.redhat.com/security/cve/CVE-2026-112946",
+            "https://github.com/vitejs/vite",
+            "https://github.com/vitejs/vite/commit/170b92791421bcd484f7325936d989a82d6bd4aa",
+            "https://github.com/vitejs/vite/commit/45c0e3392a298626955a0ab93a8e51232daac721",
+            "https://github.com/vitejs/vite/commit/c3e06f92e969952466b4e2f5801e85e1e00cd905",
+            "https://github.com/vitejs/vite/commit/e570d8d016096b5f8f6f09808376ca6cf73f27d0",
+            "https://github.com/vitejs/vite/commit/f0d76c7da13d5e794807b82f0b86c1931a8438e3",
+            "https://github.com/vitejs/vite/pull/23656",
+            "https://github.com/vitejs/vite/security/advisories/GHSA-rq7h-c2jc-7f22",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-112946",
+            "https://www.cve.org/CVERecord?id=CVE-2026-112946"
+          ],
+          "PublishedDate": "2026-10-20T16:17:05.21Z",
+          "LastModifiedDate": "2026-10-20T19:56:45.543Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-39365",
+          "VendorIDs": [
+            "GHSA-4w7w-66w2-5vf9"
+          ],
+          "PkgID": "vite@5.4.21",
+          "PkgName": "vite",
+          "PkgIdentifier": {
+            "PURL": "pkg:npm/vite@5.4.21",
+            "UID": "c33224fbbbcbb56a",
+            "BOMRef": "pkg:npm/vite@5.4.21?package-id=4010d014d34adb89"
+          },
+          "InstalledVersion": "5.4.21",
+          "FixedVersion": "8.0.5, 7.3.2, 6.4.2",
+          "Status": "fixed",
+          "SeveritySource": "ghsa",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-39365",
+          "DataSource": {
+            "ID": "ghsa",
+            "Name": "GitHub Security Advisory npm",
+            "URL": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Anpm"
+          },
+          "Fingerprint": "sha256:6303f8474a97b93e38af34c69e9b5a5f7111755923d5665b375ceeff782c7f81",
+          "Title": "vite: Vite: Information disclosure via path traversal in dev server's .map request handling",
+          "Description": "Vite is a frontend tooling framework for JavaScript. From 6.0.0 to before 6.4.2, 7.3.2, and 8.0.5, the dev server’s handling of .map requests for optimized dependencies resolves file paths and calls readFile without restricting ../ segments in the URL. As a result, it is possible to bypass the server.fs.strict allow list and retrieve .map files located outside the project root, provided they can be parsed as valid source map JSON. This vulnerability is fixed in 6.4.2, 7.3.2, and 8.0.5.",
+          "Severity": "MEDIUM",
+          "CweIDs": [
+            "CWE-22"
+          ],
+          "VendorSeverity": {
+            "ghsa": 2,
+            "nvd": 2,
+            "redhat": 2
+          },
+          "CVSS": {
+            "ghsa": {
+              "V40Vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N",
+              "V40Score": 6.3
+            },
+            "nvd": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N",
+              "V3Score": 5.3
+            },
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N",
+              "V3Score": 5.3
+            }
+          },
+          "References": [
+            "https://access.redhat.com/security/cve/CVE-2026-39365",
+            "https://github.com/vitejs/vite",
+            "https://github.com/vitejs/vite/commit/79f002f2286c03c88c7b74c511c7f9fc6dc46694",
+            "https://github.com/vitejs/vite/pull/22161",
+            "https://github.com/vitejs/vite/releases/tag/v6.4.2",
+            "https://github.com/vitejs/vite/releases/tag/v7.3.2",
+            "https://github.com/vitejs/vite/releases/tag/v8.0.5",
+            "https://github.com/vitejs/vite/security/advisories/GHSA-4w7w-66w2-5vf9",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-39365",
+            "https://www.cve.org/CVERecord?id=CVE-2026-39365"
+          ],
+          "PublishedDate": "2026-04-07T20:16:30.35Z",
+          "LastModifiedDate": "2026-07-24T21:10:00.143Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-53571",
+          "VendorIDs": [
+            "GHSA-fx2h-pf6j-xcff"
+          ],
+          "PkgID": "vite@5.4.21",
+          "PkgName": "vite",
+          "PkgIdentifier": {
+            "PURL": "pkg:npm/vite@5.4.21",
+            "UID": "c33224fbbbcbb56a",
+            "BOMRef": "pkg:npm/vite@5.4.21?package-id=4010d014d34adb89"
+          },
+          "InstalledVersion": "5.4.21",
+          "FixedVersion": "8.0.16, 7.3.5, 6.4.3",
+          "Status": "fixed",
+          "SeveritySource": "ghsa",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-53571",
+          "DataSource": {
+            "ID": "ghsa",
+            "Name": "GitHub Security Advisory npm",
+            "URL": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Anpm"
+          },
+          "Fingerprint": "sha256:718150ff7467a740093b8d7582aadadac8dcd3caa476f6f1c1edcef907e9c19b",
+          "Title": "vite: `server.fs.deny` bypass on Windows alternate paths",
+          "Description": "Vite is a frontend tooling framework for JavaScript. Prior to 8.0.16, 7.3.5, and 6.4.3, the contents of files that are specified by server.fs.deny can be returned to the browser on Windows. Vite’s dev server denies direct access to sensitive files through server.fs.deny, including entries such as .env, .env.*, and *.{crt,pem}. However, on Windows, the deny logic does not correctly normalize NTFS ADS path forms before access checks are applied. Because of this, requests such as /.env::$DATA?raw are treated as allowed paths, while Windows resolves them to the original file's default data stream. Similar to that, Windows allows accessing a file using a different name with the 8.3 short name compatibility feature. Vite did not reject accessing files via them. This vulnerability is fixed in 8.0.16, 7.3.5, and 6.4.3.",
+          "Severity": "MEDIUM",
+          "CweIDs": [
+            "CWE-22",
+            "CWE-200"
+          ],
+          "VendorSeverity": {
+            "ghsa": 2,
+            "nvd": 3
+          },
+          "CVSS": {
+            "ghsa": {
+              "V40Vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:L/VI:N/VA:N/SC:H/SI:N/SA:N",
+              "V40Score": 6.9
+            },
+            "nvd": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+              "V3Score": 7.5
+            }
+          },
+          "References": [
+            "https://github.com/vitejs/vite",
+            "https://github.com/vitejs/vite/security/advisories/GHSA-fx2h-pf6j-xcff",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-53571"
+          ],
+          "PublishedDate": "2026-06-22T18:16:44.667Z",
+          "LastModifiedDate": "2026-10-25T23:10:00.167Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-53632",
+          "VendorIDs": [
+            "GHSA-v6wh-96g9-6wx3"
+          ],
+          "PkgID": "vite@5.4.21",
+          "PkgName": "vite",
+          "PkgIdentifier": {
+            "PURL": "pkg:npm/vite@5.4.21",
+            "UID": "c33224fbbbcbb56a",
+            "BOMRef": "pkg:npm/vite@5.4.21?package-id=4010d014d34adb89"
+          },
+          "InstalledVersion": "5.4.21",
+          "FixedVersion": "8.0.16, 7.3.5, 6.4.3",
+          "Status": "fixed",
+          "SeveritySource": "ghsa",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-53632",
+          "DataSource": {
+            "ID": "ghsa",
+            "Name": "GitHub Security Advisory npm",
+            "URL": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Anpm"
+          },
+          "Fingerprint": "sha256:066aba20129229968207276ca352bd2e4ce39602643c71da0904dfd26aa4baf9",
+          "Title": "launch-editor: launch-editor: Credential compromise via NTLMv2 password hash leak through UNC path access",
+          "Description": "launch-editor allows users to open files with line numbers in editor from Node.js. Prior to 2.14.1, the launch-editor NPM package accesses arbitrary paths including Windows UNC paths. When a UNC path is opened, Windows automatically attempts NTLM authentication to the remote host, causing the user’s NTLMv2 password hash to be leaked to an attacker-controlled SMB server. This can result in credential compromise through offline hash cracking. This vulnerability is fixed in 2.14.1.",
+          "Severity": "MEDIUM",
+          "CweIDs": [
+            "CWE-73",
+            "CWE-522"
+          ],
+          "VendorSeverity": {
+            "ghsa": 2,
+            "redhat": 2
+          },
+          "CVSS": {
+            "ghsa": {
+              "V40Vector": "CVSS:4.0/AV:N/AC:H/AT:N/PR:N/UI:A/VC:N/VI:N/VA:N/SC:H/SI:H/SA:H",
+              "V40Score": 5.5
+            },
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:N/A:N",
+              "V3Score": 5.3
+            }
+          },
+          "References": [
+            "https://access.redhat.com/security/cve/CVE-2026-53632",
+            "https://advisory.echohq.com/cve/CVE-2026-53632",
+            "https://github.com/advisories/GHSA-v6wh-96g9-6wx3",
+            "https://github.com/vitejs/launch-editor",
+            "https://github.com/vitejs/launch-editor/security/advisories/GHSA-v6wh-96g9-6wx3",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-53632",
+            "https://www.cve.org/CVERecord?id=CVE-2026-53632"
+          ],
+          "PublishedDate": "2026-06-22T18:16:44.827Z",
+          "LastModifiedDate": "2026-06-23T15:44:39.343Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-112945",
+          "VendorIDs": [
+            "GHSA-9jrq-w75r-8gcw"
+          ],
+          "PkgID": "vite@5.4.21",
+          "PkgName": "vite",
+          "PkgIdentifier": {
+            "PURL": "pkg:npm/vite@5.4.21",
+            "UID": "c33224fbbbcbb56a",
+            "BOMRef": "pkg:npm/vite@5.4.21?package-id=4010d014d34adb89"
+          },
+          "InstalledVersion": "5.4.21",
+          "FixedVersion": "8.3.3, 8.2.4, 8.1.6, 7.3.7, 6.4.4",
+          "Status": "fixed",
+          "SeveritySource": "ghsa",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-112945",
+          "DataSource": {
+            "ID": "ghsa",
+            "Name": "GitHub Security Advisory npm",
+            "URL": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Anpm"
+          },
+          "Fingerprint": "sha256:ea305d82bee7cadecc679abe4e882420f4a0c6c2589a7ad7f1c5c5a7275334f9",
+          "Title": "vite: vite: Arbitrary script execution via improper URL handling during HTML transformation",
+          "Description": "Vite is a frontend tooling framework for JavaScript. Prior to 6.4.4, 7.3.7, 8.1.6, 8.2.4, and 8.3.3, applications using custom middleware are vulnerable when they pass an unchanged browser request URL to server.transformIndexHtml. getHtmlFilename uses the query-bearing request URL to resolve an existing local file while preserving attacker-supplied leading slashes in the generated proxy module URL. If the transformed HTML contains an inline module script and a victim browser loads the crafted development-server page, the leading double slash makes the browser fetch and execute an attacker-controlled module in the Vite-served page. This execution can expose sensitive page data or permit critical actions available to the affected application. This issue is fixed in versions 6.4.4, 7.3.7, 8.1.6, 8.2.4, and 8.3.3.",
+          "Severity": "LOW",
+          "CweIDs": [
+            "CWE-80"
+          ],
+          "VendorSeverity": {
+            "ghsa": 1,
+            "redhat": 2
+          },
+          "CVSS": {
+            "ghsa": {
+              "V40Vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:A/VC:L/VI:L/VA:N/SC:N/SI:N/SA:N",
+              "V40Score": 2.1
+            },
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N",
+              "V3Score": 6.1
+            }
+          },
+          "References": [
+            "https://access.redhat.com/security/cve/CVE-2026-112945",
+            "https://github.com/vitejs/vite",
+            "https://github.com/vitejs/vite/commit/7dafd8e56f152403a3230608fa4005273c2e9e17",
+            "https://github.com/vitejs/vite/pull/23653",
+            "https://github.com/vitejs/vite/security/advisories/GHSA-9jrq-w75r-8gcw",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-112945",
+            "https://www.cve.org/CVERecord?id=CVE-2026-112945"
+          ],
+          "PublishedDate": "2026-10-20T16:17:05.043Z",
+          "LastModifiedDate": "2026-10-28T15:17:03.2Z"
+        }
+      ]
+    }
+  ]
+}

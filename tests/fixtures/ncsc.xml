@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss xmlns:dc="http://purl.org/dc/elements/1.1/" version="2.0" xml:base="https://www.ncsc.gov.uk/">
+  <channel>
+    <title>All Feed</title>
+    <link>https://www.ncsc.gov.uk/</link>
+    <description>This includes feeds from report, guidance and blog-post</description>
+    <item>
+      <title>Active exploitation of vulnerability affecting Microsoft .NET Framework ASP.NET</title>
+      <link>https://www.ncsc.gov.uk/news/active-exploitation-aspnet</link>
+      <description>The NCSC is urging UK organisations to take immediate action to mitigate CVE-2026-10001, a critical vulnerability affecting Microsoft .NET Framework ASP.NET.</description>
+      <pubDate>Wed, 09 Dec 2026 12:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://www.ncsc.gov.uk/news/active-exploitation-aspnet</guid>
+    </item>
+    <item>
+      <title>SIM swap fraud: how criminals use phone numbers to access your online accounts</title>
+      <link>https://www.ncsc.gov.uk/blogs/sim-swap-fraud</link>
+      <description>Learn how SIM swap fraud works and why passkeys help.</description>
+      <pubDate>Tue, 08 Dec 2026 12:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://www.ncsc.gov.uk/blogs/sim-swap-fraud</guid>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,44 @@
+name: collect threat intel
+
+on:
+  schedule:
+    - cron: "0 * * * *"
+  workflow_dispatch:
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -r requirements.txt
+      # Keep the database and snapshots between runs.
+      - uses: actions/cache@v4
+        with:
+          path: data
+          key: kb-data-${{ github.run_id }}
+          restore-keys: kb-data-
+      - name: ThreatFox (hourly)
+        run: python -m kb.collect --source threatfox
+        env:
+          ABUSECH_AUTH_KEY: ${{ secrets.ABUSECH_AUTH_KEY }}
+      # KEV before OSV, so OSV can keep records that link a KEV CVE to a package.
+      - name: KEV and NCSC (every 12 h)
+        if: github.event_name == 'workflow_dispatch' || (github.run_number % 12 == 0)
+        run: |
+          python -m kb.collect --source cisa_kev
+          python -m kb.collect --source ncsc_rss
+      - name: OSV and GHSA (every 6 h)
+        if: github.event_name == 'workflow_dispatch' || (github.run_number % 6 == 0)
+        run: |
+          python -m kb.collect --source osv_mal
+          python -m kb.collect --source ghsa_malware
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: DataDog (daily)
+        if: github.event_name == 'workflow_dispatch' || (github.run_number % 24 == 0)
+        run: python -m kb.collect --source datadog
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

@@ -1,0 +1,5 @@
+{"id": "local:ci-env-exfil", "text": "only in CI, collects environment variable names or secrets and sends them to a remote host during install. capabilities: credential_env_read, install_hook_code, network_call"}
+{"id": "local:b64-dropper", "text": "decodes a base64 payload and executes it at install time, then downloads a second stage. capabilities: base64_decode, eval_exec, install_hook_code, network_call"}
+{"id": "local:cred-file-stealer", "text": "reads ~/.aws/credentials, ~/.npmrc or ssh keys and uploads them. capabilities: credential_file_read, network_call"}
+{"id": "local:update-check", "text": "optional update check: fetches the latest version number when the user calls it. capabilities: network_call"}
+{"id": "local:reverse-shell", "text": "opens a socket to a remote host and spawns a shell process. capabilities: network_call, subprocess_exec"}

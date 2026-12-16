@@ -1,0 +1,90 @@
+# Stage 4: compromise detection. Weights are 0-1 and combine with noisy-OR
+# (score = 1 - prod(1 - w)). Stage 6 does the real risk scoring; this score only
+# orders findings and decides what goes to the sandbox.
+
+verdict:
+  suspicious: 0.5   # score at or above this: "suspicious", always sent to the sandbox
+  review: 0.25      # at or above this: "review"
+
+# Capabilities *added* since the previous version or the long-term baseline.
+capability_weights:
+  network: 0.2           # alone, usually a feature; it matters in combination
+  env_read: 0.1           # reads one named variable, usually config
+  env_harvest: 0.6        # iterates the environment or reads token/secret/key names
+  process_spawn: 0.4
+  dynamic_exec: 0.4
+  obfuscation: 0.6
+  binary: 0.4
+  native_code: 0.2
+  install_hook: 0.5       # code that runs at install time
+  install_network: 0.7    # network access at install time: the payload may not be in the code
+  url_dependency: 0.5     # dependency fetched from a URL instead of the registry
+  credential_file_read: 0.7
+  crypto_wallet: 0.7
+  local_llm: 0.5          # calls a local LLM runtime (e.g. Ollama) to generate code at run time
+
+# Seen together in one version, added since the baseline: the classic stealer shape.
+exfil_pattern_weight: 0.8
+
+# A package with no history: capabilities present are weighed at this fraction.
+no_history_factor: 0.7
+
+# Seeing any of these routes the package to the Stage 5 sandbox, whatever the score.
+sandbox_capabilities: [obfuscation, binary, install_network, dynamic_exec]
+
+history:
+  # Contents are downloaded and diffed only for versions newer than this (or with
+  # another signal, or --deep). Older versions have had time to be reported.
+  deep_scan_if_newer_than_days: 180
+  baseline_min_age_days: 365  # baseline = newest version at least this much older than the target, else the oldest
+  max_versions_scanned: 6     # baseline, target and up to this many between them in total
+  slow_drift_min_total: 2     # caps added since baseline, while no single step added more than one
+  slow_drift_weight: 0.3
+  new_maintainer_weight: 0.4
+  odd_publish_hour_weight: 0.15
+  odd_publish_hour_gap: 6     # hours away from every earlier publish hour (UTC)
+  odd_publish_hour_min_history: 4
+  repository_changed_weight: 0.4
+  new_dependency_weight: 0.15
+
+identity:
+  new_package_days: 30
+  new_package_weight: 0.3
+  typosquat_weight: 0.6
+  typosquat_min_ratio: 85     # rapidfuzz ratio against a popular name, 0-100
+  slopsquat_weight: 0.6
+  # Small curated lists for the demo. A real deployment loads the top few thousand
+  # names per ecosystem from deps.dev or the registries' download stats.
+  popular:
+    PyPI: [requests, urllib3, numpy, pandas, httpx, fastapi, starlette, pydantic, uvicorn,
+           django, flask, boto3, botocore, setuptools, certifi, idna, colorama, python-dateutil,
+           pyyaml, cryptography, pyjwt, jinja2, click, pytest, scipy, matplotlib, pillow,
+           sqlalchemy, aiohttp, six, typing-extensions, charset-normalizer, packaging]
+    npm: [react, react-dom, lodash, express, axios, chalk, commander, debug, vite, webpack,
+          typescript, dayjs, moment, esbuild, rollup, eslint, prettier, jest, uuid, dotenv,
+          next, vue, colors, cross-env, node-fetch, yargs, minimist, semver, tslib]
+  # Names that AI coding tools have been seen to invent (slopsquatting targets).
+  hallucinated:
+    PyPI: [huggingface-cli, python-jwt-utils, flask-sqlalchemy-utils, fastapi-auth-utils,
+           requests-toolbelt-extra, pandas-profiling-utils, openai-utils]
+    npm: [react-hook-utils, express-mongo-sanitizer, node-env-config, axios-retry-utils]
+
+kb:
+  watch_hit_weight: 0.4        # a watch-lane KB hit: noted, never alerts on its own
+  ioc_watch_weight: 0.5
+  capability_match_min_jaccard: 0.5
+  capability_match_weight: 0.3 # multiplied by the matched threat's confidence
+
+cooldown:
+  hours: 72
+  weight: 0.3
+  range_exposure_weight: 0.5
+  # Publishers whose new versions skip the cool-down. A tier-A advisory naming a
+  # version as fixed would also vouch for it; that needs a KB field we don't have yet.
+  trusted_publishers: {PyPI: [], npm: []}
+
+registry:
+  # Registry downloads are read in memory only, never written to disk or run.
+  allowed_hosts: [pypi.org, files.pythonhosted.org, registry.npmjs.org]
+  max_download_mb: 25
+  max_file_kb: 512             # larger text files are skipped (but noted)

@@ -1,0 +1,12 @@
+[theme]
+# The dependency tree and the status colours are designed for a light surface.
+base = "light"
+primaryColor = "#257de0"
+secondaryBackgroundColor = "#f1f6fd"
+textColor = "#191919"
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"

@@ -1,0 +1,29 @@
+{
+  "title": "CISA Catalog of Known Exploited Vulnerabilities",
+  "count": 3,
+  "vulnerabilities": [
+    {
+      "cveID": "CVE-2026-10002",
+      "vulnerabilityName": "Good record",
+      "dateAdded": "2026-12-10",
+      "shortDescription": "A valid entry.",
+      "knownRansomwareCampaignUse": "Unknown",
+      "cwes": ["CWE-79"]
+    },
+    {
+      "cveID": "NOT-A-CVE",
+      "vulnerabilityName": "Bad identifier",
+      "dateAdded": "2026-12-10",
+      "shortDescription": "Fails the CVE pattern in the schema gate.",
+      "knownRansomwareCampaignUse": "Unknown",
+      "cwes": []
+    },
+    {
+      "cveID": "CVE-2026-10003",
+      "vulnerabilityName": "Missing dateAdded",
+      "shortDescription": "Fails mapping before the gate.",
+      "knownRansomwareCampaignUse": "Unknown",
+      "cwes": []
+    }
+  ]
+}

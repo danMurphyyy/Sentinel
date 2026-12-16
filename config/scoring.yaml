@@ -1,0 +1,25 @@
+# Layer 1: source trust
+tier_trust: {A: 0.9, B: 0.65, C: 0.35, new: 0.2}
+prior_weight: 10
+
+# Layer 2: threat confidence
+# evidence_level (0-3) -> evidence factor. Concave on purpose: the first concrete
+# detail (a version, a CVE, an IoC) matters most. See docs in README.
+evidence_factor: {0: 0.4, 1: 0.7, 2: 0.85, 3: 1.0}
+single_source_cap: 0.6
+verified_ioc_bonus: 0.1
+
+# Lanes
+verified_min_confidence: 0.7
+verified_min_independent_sources: 2
+
+# Layer 3: rank
+relevance_watchlist: 1.0
+relevance_other: 0.3
+half_life_days_fast: 7
+half_life_days_default: 90
+fast_keywords: [ransomware, worm]
+
+# RSS clustering
+rss_title_jaccard: 0.6
+rss_window_days: 7

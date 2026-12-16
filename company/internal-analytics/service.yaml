@@ -1,0 +1,10 @@
+name: internal-analytics
+business_function: Builds weekly sales and payments reports for finance.
+criticality: medium
+environment: production
+exposure: internal
+language: python
+manifest: requirements.in
+lockfile: requirements.txt
+handles: [aggregated sales data, read-only warehouse credentials]
+owner: data-team

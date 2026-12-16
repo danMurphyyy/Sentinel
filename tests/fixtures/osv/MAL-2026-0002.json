@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.7.3",
+  "id": "MAL-2026-0002",
+  "published": "2026-12-05T10:00:00Z",
+  "modified": "2026-12-05T10:00:00Z",
+  "summary": "Malicious code in evil-dd (npm)",
+  "details": "\n---\n_-= Per source details. Do not edit below this line.=-_\n\n## Source: ossf-package-analysis (aa11bb22)\nThe OpenSSF Package Analysis project identified 'evil-dd' @ 2.0.0 (npm) as malicious.\n",
+  "affected": [
+    {
+      "package": {"name": "evil-dd", "ecosystem": "npm", "purl": "pkg:npm/evil-dd"},
+      "ranges": [{"type": "SEMVER", "events": [{"introduced": "2.0.0"}, {"fixed": "2.0.1"}]}],
+      "versions": ["2.0.0"]
+    }
+  ]
+}

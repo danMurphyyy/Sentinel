@@ -1,0 +1,47 @@
+# Stage 6: risk scoring. score = confidence x severity x exposure, each 0-1.
+
+levels:            # score at or above -> level
+  critical: 0.6
+  high: 0.35
+  medium: 0.15     # below: low
+
+# Daily alert budget: only the top-ranked findings reach the analyst; the rest go to
+# the digest. Critical findings alert even past the budget (an exploited CVE in the
+# payment service should not wait for tomorrow), and are counted against it.
+alert_budget: 5
+alert_min_level: high
+critical_always_alerts: true
+
+confidence:
+  # Static analysis alone (Stage 4) is capped; the sandbox moves it either way.
+  suspicious_static_cap: 0.75
+  suspicious_from_detection_score: 0.75   # confidence = min(cap, score x this)
+  sandbox_confirmed: 0.95
+  sandbox_not_confirmed_factor: 0.5
+  verified_ioc_match: 0.9
+  # A CVE Trivy matched on the exact version: present for sure, but with no evidence
+  # anyone exploits it. Exploited CVEs take their KB confidence instead.
+  cve_unexploited: 0.4
+
+severity:
+  known_malicious: 0.95
+  steals_secrets: 0.95        # env harvesting, credential files, wallets, exfil pattern
+  remote_code_at_install: 0.85
+  hidden_or_dynamic_code: 0.7 # obfuscation, dynamic exec, process spawning
+  other_suspicious: 0.5
+  cve: {CRITICAL: 0.95, HIGH: 0.75, MEDIUM: 0.5, LOW: 0.25, UNKNOWN: 0.4}
+  exploited_floor: 0.85       # a CISA KEV CVE is at least this severe
+  extra_per_serious_cve: 0.02 # each further HIGH/CRITICAL CVE on the same version adds this (cap 1)
+  ransomware: 1.0
+
+exposure:
+  criticality: {critical: 1.0, high: 0.85, medium: 0.7, low: 0.5}
+  network: {internet: 1.0, internal: 0.85}
+  # Malicious code runs wherever the package is *installed*, and CI and build machines
+  # hold publishing tokens and cloud credentials, so they weigh as much as production.
+  # A vulnerability matters mostly where the code *serves* requests.
+  environment:
+    malicious: {production: 1.0, ci: 1.0, staging: 0.8, dev: 0.8}
+    vulnerability: {production: 1.0, ci: 0.5, staging: 0.6, dev: 0.2}
+  breadth_per_extra_service: 0.1   # added per additional service reached, capped at 1
+  not_installed_factor: 0.6        # only on the next install, not running yet

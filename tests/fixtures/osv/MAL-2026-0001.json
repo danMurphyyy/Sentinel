@@ -1,0 +1,17 @@
+{
+  "schema_version": "1.7.3",
+  "id": "MAL-2026-0001",
+  "published": "2026-12-01T10:00:00Z",
+  "modified": "2026-12-02T10:00:00Z",
+  "aliases": ["GHSA-aaaa-bbbb-cccc"],
+  "summary": "Malicious code in evil-pkg (npm)",
+  "details": "\n---\n_-= Per source details. Do not edit below this line.=-_\n\n## Source: ghsa-malware (861d73fdebc783ac105077a9c4483c1c7e4528821dcd7c8e7b8a1e27bbed1f9a)\nAny computer that has this package installed or running should be considered fully compromised.\n\n## Source: ossf-package-analysis (e0e6d7a1b2c3)\nThe OpenSSF Package Analysis project identified 'evil-pkg' @ 1.0.1 (npm) as malicious.\n\nIt is considered malicious because:\n\n- The package executes one or more commands associated with malicious behavior.\n- A postinstall script reads environment variables and sends them to a remote host.\n",
+  "affected": [
+    {
+      "package": {"name": "evil-pkg", "ecosystem": "npm", "purl": "pkg:npm/evil-pkg"},
+      "ranges": [{"type": "SEMVER", "events": [{"introduced": "0"}]}],
+      "versions": ["1.0.1"]
+    }
+  ],
+  "references": [{"type": "ADVISORY", "url": "https://github.com/advisories/GHSA-aaaa-bbbb-cccc"}]
+}

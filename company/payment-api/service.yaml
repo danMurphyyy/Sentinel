@@ -1,0 +1,10 @@
+name: payment-api
+business_function: Takes card payments at checkout and calls the payment provider.
+criticality: critical
+environment: production
+exposure: internet
+language: python
+manifest: requirements.in
+lockfile: requirements.txt
+handles: [cardholder data, payment provider API keys]
+owner: payments-team

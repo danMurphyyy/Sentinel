@@ -1,0 +1,26 @@
+[
+  {
+    "ghsa_id": "GHSA-aaaa-bbbb-cccc",
+    "cve_id": null,
+    "url": "https://api.github.com/advisories/GHSA-aaaa-bbbb-cccc",
+    "html_url": "https://github.com/advisories/GHSA-aaaa-bbbb-cccc",
+    "summary": "Malware in evil-pkg",
+    "description": "Any computer that has this package installed or running should be considered fully compromised.",
+    "type": "malware",
+    "severity": "critical",
+    "identifiers": [{"value": "GHSA-aaaa-bbbb-cccc", "type": "GHSA"}],
+    "references": ["https://github.com/advisories/GHSA-aaaa-bbbb-cccc"],
+    "published_at": "2026-12-01T08:00:00Z",
+    "updated_at": "2026-12-01T08:00:02Z",
+    "withdrawn_at": null,
+    "vulnerabilities": [
+      {
+        "package": {"ecosystem": "npm", "name": "evil-pkg"},
+        "vulnerable_version_range": "= 1.0.1",
+        "first_patched_version": null,
+        "vulnerable_functions": []
+      }
+    ],
+    "cwes": [{"cwe_id": "CWE-506", "name": "Embedded Malicious Code"}]
+  }
+]

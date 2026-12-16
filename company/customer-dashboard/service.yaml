@@ -1,0 +1,10 @@
+name: customer-dashboard
+business_function: Lets customers see their orders, invoices and payment history.
+criticality: high
+environment: production
+exposure: internet
+language: javascript
+manifest: package.json
+lockfile: package-lock.json
+handles: [customer session tokens, order history]
+owner: web-team

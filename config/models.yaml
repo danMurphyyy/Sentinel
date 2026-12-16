@@ -1,0 +1,35 @@
+# AI layer: local LLM through Ollama. ai/llm.py is the only module that reads this.
+host: http://127.0.0.1:11434
+allowed_hosts: [127.0.0.1, localhost]   # never send package text anywhere else
+timeout: 180
+retries: 1                               # one retry, then {"status": "llm_unavailable"}
+num_ctx: 4096
+temperature: 0
+
+# Reviewer: the brief said 300, but Ollama's JSON output is indented and ran out at 300 and 500.
+tasks:
+  reviewer: {model: "qwen3:4b", think: false, num_predict: 800, num_predict_think: 1200}
+  triggers: {model: "qwen3:4b", think: false, num_predict: 120}
+  summary:  {model: "qwen3:4b", think: false, num_predict: 220}
+  news:     {model: "qwen3:4b", think: false, num_predict: 150}
+
+summary_mode: template    # template (no LLM) | llm
+
+# The reviewer may only name these CWEs; anything else is dropped.
+cwe_allowlist: [CWE-506, CWE-912, CWE-798, CWE-200, CWE-78, CWE-94, CWE-502, CWE-22]
+
+# What the LLM-derived inputs add to Stage 6 confidence. They can only raise it.
+llm_raise:
+  injection: 0.9          # a package that tries to talk the reviewer round
+  refused: 0.6
+  hallucinated: 0.0       # counted and shown, never used to raise or lower
+  cwe: 0.7                # reviewer names an allowlisted CWE with conf >= 0.5
+  min_conf_for_cwe: 0.5
+
+# Sandbox profiles for conditions (config/sandbox.yaml) and the routing threshold.
+max_condition_runs: 6
+route_threshold: 0.5
+
+# Which Stage 5 profile (config/sandbox.yaml) replays each condition. Others are listed as
+# "unreplayed" in the result: Stage 5 has no profile for them yet.
+condition_profiles: {CI: ci, GITHUB_ACTIONS: ci}

@@ -1,0 +1,2 @@
+# Ecosystems the organisation actually uses. Threats here get relevance 1.0.
+ecosystems: [npm, PyPI]

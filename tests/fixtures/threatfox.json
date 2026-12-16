@@ -1,0 +1,52 @@
+{
+  "query_status": "ok",
+  "data": [
+    {
+      "id": "1500001",
+      "ioc": "evil-c2.example.com",
+      "threat_type": "botnet_cc",
+      "threat_type_desc": "Indicator that identifies a botnet command&control server (C&C)",
+      "ioc_type": "domain",
+      "ioc_type_desc": "Domain that is used for botnet Command&control (C&C)",
+      "malware": "win.lumma",
+      "malware_printable": "Lumma Stealer",
+      "malware_alias": null,
+      "malware_malpedia": "https://malpedia.caad.fkie.fraunhofer.de/details/win.lumma",
+      "confidence_level": 100,
+      "first_seen": "2026-12-10 08:00:00 UTC",
+      "last_seen": null,
+      "reference": "https://example.org/report",
+      "reporter": "someone",
+      "tags": ["LummaStealer"]
+    },
+    {
+      "id": "1500002",
+      "ioc": "203.0.113.7:443",
+      "threat_type": "botnet_cc",
+      "threat_type_desc": "Indicator that identifies a botnet command&control server (C&C)",
+      "ioc_type": "ip:port",
+      "malware": "win.lumma",
+      "malware_printable": "Lumma Stealer",
+      "confidence_level": 50,
+      "first_seen": "2026-12-11 08:00:00 UTC",
+      "last_seen": null,
+      "reference": null,
+      "reporter": "someone",
+      "tags": null
+    },
+    {
+      "id": "1500003",
+      "ioc": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+      "threat_type": "payload",
+      "ioc_type": "sha1_hash",
+      "malware": "win.lumma",
+      "malware_printable": "Lumma Stealer",
+      "confidence_level": 75,
+      "first_seen": "2026-12-11 09:00:00 UTC",
+      "last_seen": null,
+      "reference": null,
+      "reporter": "someone",
+      "tags": null
+    }
+  ]
+}

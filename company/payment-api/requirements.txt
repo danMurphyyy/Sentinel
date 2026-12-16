@@ -1,0 +1,55 @@
+#
+# Lockfile in pip-compile format, for Python 3.12.
+# Simulated company: written by hand from real PyPI metadata, so there are no --hash lines.
+# colour-utils is our own test package, not on PyPI. See company/README.md.
+#
+#    pip-compile --output-file=requirements.txt requirements.in
+#
+annotated-types==0.7.0
+    # via pydantic
+anyio==4.7.0
+    # via
+    #   httpx
+    #   starlette
+certifi==2024.8.30
+    # via
+    #   httpcore
+    #   httpx
+click==8.1.7
+    # via uvicorn
+colour-utils==1.2.1
+    # via -r requirements.in
+fastapi==0.115.6
+    # via -r requirements.in
+h11==0.14.0
+    # via
+    #   httpcore
+    #   uvicorn
+httpcore==1.0.7
+    # via httpx
+httpx==0.27.2
+    # via -r requirements.in
+idna==3.10
+    # via
+    #   anyio
+    #   httpx
+pydantic==2.10.3
+    # via fastapi
+pydantic-core==2.27.1
+    # via pydantic
+pyjwt==2.10.1
+    # via -r requirements.in
+sniffio==1.3.1
+    # via
+    #   anyio
+    #   httpx
+starlette==0.41.3
+    # via fastapi
+typing-extensions==4.12.2
+    # via
+    #   anyio
+    #   fastapi
+    #   pydantic
+    #   pydantic-core
+uvicorn==0.32.1
+    # via -r requirements.in

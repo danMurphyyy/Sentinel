@@ -1,0 +1,15 @@
+{
+  "ecosystem": "PyPI",
+  "name": "colour-utils",
+  "note": "Local test index. Simulated registry metadata for our own harmless test package; not on PyPI.",
+  "versions": [
+    {"version": "1.0.0", "published": "2025-03-04T10:12:00Z", "uploader": "mira-chen",
+     "repository": "https://github.com/acme-oss/colour-utils", "requires": []},
+    {"version": "1.1.0", "published": "2025-07-15T14:40:00Z", "uploader": "mira-chen",
+     "repository": "https://github.com/acme-oss/colour-utils", "requires": []},
+    {"version": "1.2.0", "published": "2026-09-22T11:05:00Z", "uploader": "mira-chen",
+     "repository": "https://github.com/acme-oss/colour-utils", "requires": []},
+    {"version": "1.2.1", "published": "2026-12-10T03:12:00Z", "uploader": "colour-utils-release",
+     "repository": "https://github.com/acme-oss/colour-utils", "requires": []}
+  ]
+}
